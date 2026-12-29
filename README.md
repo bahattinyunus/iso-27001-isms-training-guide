@@ -1,8 +1,5 @@
 # 🛡️ ISO 27001: Bilgi Güvenliği Yönetim Sistemi (BGYS) Kurumsal Eğitim Portalı
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ![ISO 27001 Banner](./assets/banner.png)
 
 <p align="center">
